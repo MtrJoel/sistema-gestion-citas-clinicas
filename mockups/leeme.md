@@ -1,1 +1,2 @@
-Agrega carpeta mockups y Agrega documento de mockups del sistema
+# Mockups
+Esta carpeta contiene el documento de wireframes del Sistema de Gestión de Citas para Clínicas.
